@@ -352,6 +352,9 @@ class BancoDadosDAO {
             );
         """;
 
+
+        
+
         String sqlCertificado = """
             CREATE TABLE IF NOT EXISTS tb_certificado_calibracao (
                 id_certificado INTEGER PRIMARY KEY AUTOINCREMENT,

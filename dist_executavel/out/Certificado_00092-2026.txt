@@ -1,0 +1,21 @@
+=========================================================================================
+SCHULZ S.A. - LABORATORIO DE METROLOGIA | CERTIFICADO DE CALIBRACAO N 00092/2026
+=========================================================================================
+Solicitante: Usinagem I | Ordem de Servico (OS): OS-2026-092
+Instrumento: Dispositivo de controle | Codigo/TAG: 703.1208 | Fabricante: Nao consta
+Data Calibracao: 2026-11-28 | Validade: 2026-11-29 | Temp. Ref.: 20.0 C
+Padrao Utilizado: MMC Carl Zeiss 500.011 | Procedimento: ITL-0026 (Rev. 2) | EA-4/02
+-----------------------------------------------------------------------------------------
+Parametro Avaliado     |  Nominal |  Tol. + |  Tol. - |   Obtido |     Erro |   U (mm) | Status
+-----------------------------------------------------------------------------------------
+PLANICIDADE_BASE       |    0.000 |  +0.050 |  +0.000 |    0.013 |  +0.0130 | +/-2.000 | APROVADO
+ENTRE_CENTROS_A_B      |  125.000 |  +0.030 |  -0.030 |  125.009 |  +0.0090 | +/-3.000 | APROVADO
+FURO_GUIA_01_DIAM      |   12.000 |  +0.018 |  +0.000 |   12.008 |  +0.0080 | +/-2.000 | APROVADO
+FURO_GUIA_02_DIAM      |   12.000 |  +0.018 |  +0.000 |   12.012 |  +0.0120 | +/-2.000 | APROVADO
+PERPENDICULARIDADE_REF |    0.000 |  +0.040 |  +0.000 |    0.020 |  +0.0200 | +/-3.000 | APROVADO
+ALTURA_PINO_BATENTE    |   45.500 |  +0.050 |  -0.050 |   45.484 |  -0.0160 | +/-2.000 | APROVADO
+-----------------------------------------------------------------------------------------
+PARECER TECNICO FINAL: APROVADO (Conforme especificacoes metrologicas)
+Signatario Autorizado: Joao Carlos Gomes de Oliveira
+Emitido eletronicamente em: 2026-11-29T19:23:04.386376500
+=========================================================================================
