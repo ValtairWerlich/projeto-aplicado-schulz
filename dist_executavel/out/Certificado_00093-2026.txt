@@ -1,0 +1,20 @@
+=========================================================================================
+SCHULZ S.A. - LABORATORIO DE METROLOGIA | CERTIFICADO DE CALIBRACAO N 00093/2026
+=========================================================================================
+Solicitante: Usinagem I | Ordem de Servico (OS): OS-2026-093
+Instrumento: Dispositivo de controle | Codigo/TAG: 703.1208 | Fabricante: Nao consta
+Data Calibracao: 2026-11-28 | Validade: 2026-11-29 | Temp. Ref.: 20.0 C
+Padrao Utilizado: MMC Carl Zeiss 500.011 | Procedimento: ITL-0026 (Rev. 2) | EA-4/02
+-----------------------------------------------------------------------------------------
+Parametro Avaliado     |  Nominal |  Tol. + |  Tol. - |   Obtido |     Erro |   U (mm) | Status
+-----------------------------------------------------------------------------------------
+DIAMETRO_PASSA_1       |   20.000 |  +0.005 |  -0.005 |   19.999 |  -0.0015 | +/-1.000 | APROVADO
+DIAMETRO_NAO_PASSA_1   |   20.021 |  +0.005 |  -0.005 |   20.010 |  -0.0110 | +/-1.000 | REPROVADO
+CILINDRICIDADE_CORPO   |    0.000 |  +0.004 |  +0.000 |    0.010 |  +0.0095 | +/-1.000 | REPROVADO
+BATIMENTO_RADIAL       |    0.000 |  +0.010 |  +0.000 |    0.007 |  +0.0065 | +/-2.000 | APROVADO
+COMPRIMENTO_UTIL       |   60.000 |  +0.100 |  -0.100 |   60.043 |  +0.0425 | +/-4.000 | APROVADO
+-----------------------------------------------------------------------------------------
+PARECER TECNICO FINAL: REPROVADO (2 cota(s) fora da tolerancia)
+Signatario Autorizado: Joao Carlos Gomes de Oliveira
+Emitido eletronicamente em: 2026-11-29T19:25:29.426674100
+=========================================================================================
